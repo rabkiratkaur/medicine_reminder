@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1762179433534,
+    "name": "asprin",
+    "dosage": "100mg",
+    "time": "19:47",
+    "frequency": "daily",
+    "expiryDate": "2025-11-07",
+    "notes": "",
+    "taken": true,
+    "lastTaken": "2025-11-03T14:44:12.604Z",
+    "createdAt": "2025-11-03T14:17:13.534Z"
+  },
+  {
+    "id": 1762182094518,
+    "name": "aspirin",
+    "dosage": "500mg",
+    "time": "20:32",
+    "frequency": "daily",
+    "expiryDate": "2025-11-03",
+    "notes": "",
+    "taken": false,
+    "lastTaken": null,
+    "lastReminderSent": "2025-11-03T15:02:00.031Z",
+    "createdAt": "2025-11-03T15:01:34.518Z"
+  },
+  {
+    "id": 1762187119542,
+    "userId": 1762187088961,
+    "name": "aspirin",
+    "dosage": "500mg",
+    "time": "21:57",
+    "frequency": "daily",
+    "expiryDate": "2025-11-05",
+    "notes": "",
+    "taken": false,
+    "lastTaken": null,
+    "lastReminderSent": "2025-11-03T16:27:00.046Z",
+    "createdAt": "2025-11-03T16:25:19.542Z"
+  }
+]

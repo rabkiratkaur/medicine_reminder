@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1762187088961,
+    "name": "rabkirat kaur",
+    "email": "test@gmail.com",
+    "password": "$2b$10$20KVwUkkYpzaQAp8vE7Qg.qBanPsSi3NRt8Ss.MyVaN79NasW26JS",
+    "createdAt": "2025-11-03T16:24:48.961Z"
+  },
+  {
+    "id": 1762187263971,
+    "name": "kirat",
+    "email": "test2@gmail.com",
+    "password": "$2b$10$rtgeXZQAnBE4LCWktb4hneQeZr5tomlRrWN7PStakmdh7ZakfDKJ6",
+    "createdAt": "2025-11-03T16:27:43.971Z"
+  }
+]
